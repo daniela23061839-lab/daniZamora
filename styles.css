@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5efe6;
+    color: #333;
+}
+
+/* NAV */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: #e8dfd5;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #b89b72;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(to right, #f5efe6, #e8dfd5);
+}
+
+/* EVENTOS */
+.eventos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 50px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* CAROUSEL */
+.carousel {
+    position: relative;
+}
+
+.carousel img {
+    width: 100%;
+    border-radius: 10px;
+    display: none;
+}
+
+.carousel img.active {
+    display: block;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: #b89b72;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #8c7355;
+}
+
+/* NOSOTROS */
+.nosotros {
+    padding: 50px;
+    text-align: center;
+}
+
+.info {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* FOOTER */
+footer {
+    background: #2f4f4f;
+    color: white;
+    padding: 40px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.copy {
+    text-align: center;
+    margin-top: 20px;
+}
